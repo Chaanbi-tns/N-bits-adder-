@@ -1,0 +1,224 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Feb 23 09:11:42 2026
+# Process ID         : 3268
+# Current directory  : C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.runs/synth_1
+# Command line       : vivado.exe -log Adder_Nbit.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Adder_Nbit.tcl
+# Log file           : C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.runs/synth_1/Adder_Nbit.vds
+# Journal file       : C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-L46DAFP2
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 5 5500H with Radeon Graphics         
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 14877 MB
+# Swap memory        : 3758 MB
+# Total Virtual      : 18635 MB
+# Available Virtual  : 7304 MB
+#-----------------------------------------------------------
+source Adder_Nbit.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:09 . Memory (MB): peak = 529.141 ; gain = 221.727
+Command: read_checkpoint -auto_incremental -incremental C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/utils_1/imports/synth_1/Half_Adder.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/utils_1/imports/synth_1/Half_Adder.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Adder_Nbit -part xc7a12ticsg325-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a12ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a12ti'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 16468
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1069.914 ; gain = 529.602
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Adder_Nbit' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Adder_N.vhd:13]
+INFO: [Synth 8-3491] module 'Full_Adder' declared at 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:4' bound to instance 'FA' of component 'Full_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Adder_N.vhd:29]
+INFO: [Synth 8-638] synthesizing module 'Full_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:12]
+INFO: [Synth 8-3491] module 'Half_Adder' declared at 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Half_Adder.vhd:34' bound to instance 'HA1' of component 'Half_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:26]
+INFO: [Synth 8-638] synthesizing module 'Half_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Half_Adder.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'Half_Adder' (0#1) [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Half_Adder.vhd:42]
+INFO: [Synth 8-3491] module 'Half_Adder' declared at 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Half_Adder.vhd:34' bound to instance 'HA2' of component 'Half_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:27]
+INFO: [Synth 8-256] done synthesizing module 'Full_Adder' (0#1) [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:12]
+INFO: [Synth 8-3491] module 'Full_Adder' declared at 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:4' bound to instance 'FA' of component 'Full_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Adder_N.vhd:29]
+INFO: [Synth 8-3491] module 'Full_Adder' declared at 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:4' bound to instance 'FA' of component 'Full_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Adder_N.vhd:29]
+INFO: [Synth 8-3491] module 'Full_Adder' declared at 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Full_Adder.vhd:4' bound to instance 'FA' of component 'Full_Adder' [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Adder_N.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'Adder_Nbit' (0#1) [C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/sources_1/new/Adder_N.vhd:13]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1188.684 ; gain = 648.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1188.684 ; gain = 648.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a12ticsg325-1L
+INFO: [Device 21-403] Loading part xc7a12ticsg325-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1188.684 ; gain = 648.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-6895] The reference checkpoint C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.srcs/utils_1/imports/synth_1/Half_Adder.dcp is not suitable for use with incremental synthesis for this design. Please regenerate the checkpoint for this design with -incremental_synth switch in the same Vivado session that synth_design has been run. Synthesis will continue with the default flow
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1188.684 ; gain = 648.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1188.684 ; gain = 648.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1188.684 ; gain = 648.371
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : 
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 40 (col length:40)
+BRAMs: 40 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1369.293 ; gain = 828.980
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1369.293 ; gain = 828.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 1369.293 ; gain = 828.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT3 |     2|
+|2     |LUT5 |     4|
+|3     |IBUF |     9|
+|4     |OBUF |     5|
++------+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |    20|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 1 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1600.957 ; gain = 1060.645
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1622.828 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1724.039 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 6a30c095
+INFO: [Common 17-83] Releasing license: Synthesis
+25 Infos, 0 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1724.039 ; gain = 1189.570
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1724.039 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/user/Desktop/2AGE2/S2/CONCEPTION_DES_CIRCUITS_NUMERIQUES_PROGRAMMABLES/Vivado_Test/Adder_N_Bits/Adder_N_Bits.runs/synth_1/Adder_Nbit.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Adder_Nbit_utilization_synth.rpt -pb Adder_Nbit_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Feb 23 09:12:17 2026...
